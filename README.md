@@ -76,6 +76,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[SQLDelight](https://cashapp.github.io/sqldelight/)** - A library for managing SQL databases with Kotlin Multiplatform support.
 - **[Apollo Kotlin](https://www.apollographql.com/docs/kotlin/)** - A GraphQL client for Kotlin Multiplatform.
 - **[ktorfit](https://github.com/Foso/Ktorfit)** - A type-safe HTTP client for Kotlin Multiplatform.
+- [Kui](https://kui.tszones.com) — Components for Compose Multiplatform that a command copies into your project as source, built without Material.
 
 ## Testing Tools
 
